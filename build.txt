@@ -1,0 +1,5 @@
+Compiling 1 files with Solc 0.8.26
+Solc 0.8.26 finished in 21.38s
+Error: Compiler run failed:
+Error: Yul exception:Variable expr_mpos_2 is 1 too deep in the stack [ _10 expr_14 expr_15 expr_mpos_2 expr expr_13 expr_component expr_6 expr_5 expr_14 expr_mpos_1 expr_mpos expr_address_1 _10 expr_13 _10 _11 _11 _12 expr_18 ]
+No memoryguard was present. Consider using memory-safe assembly only and annotating it via 'assembly ("memory-safe") { ... }'.
